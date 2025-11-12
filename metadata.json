@@ -1,0 +1,5 @@
+{
+  "name": "Maggrotech",
+  "description": "An application for monitoring maggot growth, displaying real-time sensor data for temperature, humidity, odor, and other relevant metrics with historical data charts.",
+  "requestFramePermissions": []
+}
